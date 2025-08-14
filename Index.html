@@ -1,0 +1,83 @@
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'aa55aa76bbc804ccc9dd1f71dccdf292',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/aa55aa76bbc804ccc9dd1f71dccdf292/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#138808" />
+  <title>स्वतंत्रता दिवस शुभकामनाएँ 🇮🇳</title>
+  <style>
+    :root{
+      --saffron:#ff9933;
+      --white:#ffffff;
+      --green:#138808;
+      --blue:#0a5eb7;
+    }
+    html,body{margin:0;height:100%;overflow:hidden;font-family:'Noto Sans Devanagari',sans-serif;background:linear-gradient(180deg,var(--saffron) 0 33.33%,var(--white) 33.33% 66.66%,var(--green) 66.66% 100%);color:#111;}
+    .waves{position:fixed;inset:0;pointer-events:none;opacity:.25;mix-blend-mode:multiply;background:repeating-linear-gradient(-45deg,var(--saffron)0 20px,transparent 20px 40px,var(--white) 40px 60px,transparent 60px 80px,var(--green) 80px 100px,transparent 100px 120px);filter:blur(8px);animation:slide 20s linear infinite;}
+    @keyframes slide{to{background-position:2000px 0;}}
+    .chakra{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(42vmin,220px);opacity:0.12;animation:spin 40s linear infinite;}
+    @keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg);}}
+    .card{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:90vw;max-width:600px;background:rgba(255,255,255,.75);backdrop-filter:blur(10px);border-radius:24px;padding:20px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.15);}
+    h1{margin:0;font-size:clamp(24px,5vw,38px);background:linear-gradient(90deg,var(--saffron),var(--blue),var(--green));-webkit-background-clip:text;color:transparent;}
+    .quote{margin:14px 0;font-size:clamp(18px,4vw,24px);font-weight:600;}
+    .author{opacity:.8;font-size:clamp(14px,3vw,16px);}
+    .msg{margin:14px 0;font-size:clamp(16px,3vw,20px);}
+    .sharebar{position:fixed;bottom:14px;left:0;right:0;display:flex;gap:10px;justify-content:center;z-index:5;}
+    .btn{border:none;border-radius:999px;padding:12px 18px;font-weight:700;background:linear-gradient(90deg,var(--saffron),var(--green));color:white;cursor:pointer;box-shadow:0 10px 20px rgba(0,0,0,.2);}
+    .btn.secondary{background:#fff;color:#111;}
+  </style>
+</head>
+<body>
+  <div class="waves"></div>
+  <svg class="chakra" viewBox="0 0 200 200"><circle cx="100" cy="100" r="90" fill="none" stroke="var(--blue)" stroke-width="6"/><circle cx="100" cy="100" r="6" fill="var(--blue)"/><g stroke="var(--blue)" stroke-width="5" stroke-linecap="round">${Array.from({length:24},(_,i)=>`<g transform='rotate(${i*15},100,100)'><line x1='100' y1='16' x2='100' y2='36'/></g>`).join('')}</g></svg>
+  <div class="card">
+    <h1>स्वतंत्रता दिवस की शुभकामनाएँ!</h1>
+    <p class="quote">“मजहब नहीं सिखाता आपस में बैर रखना<br/>हिन्दी हैं हम, वतन है हिन्दोस्तां हमारा”</p>
+    <p class="author">— सर मोहम्मद इक़बाल</p>
+    <p class="msg">आप और आपके परिवार को स्वतंत्रता दिवस की ढेरों शुभकामनाएँ।</p>
+  </div>
+  <div class="sharebar" id="sharebar">
+    <button class="btn" id="shareBtn">शेयर करें</button>
+    <button class="btn secondary" id="copyBtn">लिंक कॉपी</button>
+  </div>
+  <script>
+    (function(){
+      const sharebar=document.getElementById('sharebar');
+      const getParam=k=>new URL(location.href).searchParams.get(k);
+      const isStatus=getParam('status')==='1';
+      const inIframe=(()=>{try{return self!==top}catch(e){return true}})();
+      const standalone=window.matchMedia && window.matchMedia('(display-mode: standalone)').matches;
+      if(isStatus||inIframe||standalone){sharebar.style.display='none';}
+      const shareBtn=document.getElementById('shareBtn');
+      const copyBtn=document.getElementById('copyBtn');
+      const url=new URL(location.href);url.searchParams.delete('status');
+      shareBtn.onclick=()=>{
+        if(navigator.share){navigator.share({title:'Independence Day 🇮🇳',text:'स्वतंत्रता दिवस की शुभकामनाएँ! 🇮🇳',url:url.toString()}).catch(()=>{});}else{location.href='https://wa.me/?text='+encodeURIComponent('स्वतंत्रता दिवस की शुभकामनाएँ! 🇮🇳\n'+url.toString());}
+      };
+      copyBtn.onclick=()=>{
+        if(navigator.clipboard){navigator.clipboard.writeText(url.toString()).then(()=>{copyBtn.textContent='कॉपी हो गया ✔';setTimeout(()=>copyBtn.textContent='लिंक कॉपी',1400);});}
+      };
+    })();
+  </script>
+</body>
+</html>
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'aa55aa76bbc804ccc9dd1f71dccdf292',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/aa55aa76bbc804ccc9dd1f71dccdf292/invoke.js"></script>
